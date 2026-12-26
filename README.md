@@ -1,45 +1,38 @@
-![waving](https://capsule-render.vercel.app/api?type=waving&height=200&text=Dennis%20Araujo&fontAlignY=40&color=0:6EBBFF,100:000cff&fontColor=fff)
-<h2 align="left">Hi 👋! My name is Dennis and I'm a fullstack developer, from fortal City</h2>
+# Olá, eu sou o Dennis 👋
 
-###
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dennissant&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Dennissant&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+Estudante de **Análise e Desenvolvimento de Sistemas** (EAD), do **Brasil**, construindo base em desenvolvimento web e buscando minha primeira oportunidade de **estágio em tecnologia**.
 
-###
+Venho de anos de trabalho operacional e logístico (estoque, expedição, atendimento e entregas), o que me deu visão prática de processo, prazo e cliente — e é esse olhar que levo para os sistemas que estudo e construo.
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
+## O que estou estudando e usando
 
-###
+- **HTML, CSS e JavaScript** — fundamentos que uso nos projetos abaixo
+- **React** — em estudo e prática (página de currículo e projetos em andamento)
+- **Python** — lógica e exercícios de programação
+- **Git e GitHub** — versionamento dos projetos
 
-<div align="center">
-  <a href="https://www.instagram.com/dennis___sant?igsh=ZDBvNXV1djF0ZW4y" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <a href="https://www.linkedin.com/in/dennis-araujo-554791266" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+## Projetos
 
-###
-[![trophy](https://github-profile-trophy.vercel.app/?username=Dennissant)](https://github.com/ryo-ma/github-profile-trophy)
+### ✂️ [Barbearia Manager](https://github.com/Dennissant/barbearia-app-web)
+Sistema web de agendamento para barbearias: o cliente agenda sozinho e o barbeiro vê a agenda do dia em tempo real, sem planilha nem papel.
+**Stack:** HTML5, CSS3, JavaScript (vanilla) e Firebase/Firestore.
+**Estado:** projeto de estudo funcional; deploy público ainda não feito.
 
+### 📄 [Meu Currículo](https://github.com/Dennissant/meu-curriculo)
+Página de currículo construída para praticar componentização e estilização moderna.
+**Stack:** React, Vite e Tailwind CSS.
+**Estado:** em construção.
+
+### 🧩 Desafios de lógica
+- [Analisador de Recintos de Zoológico](https://github.com/Dennissant/Desafio-Dennissant-2024) — regras de compatibilidade entre animais e recintos, com testes em Jest (2024).
+- [Exercícios em Python](https://github.com/Dennissant/teste-codificacao-target) — Fibonacci, análise de faturamento, percentuais e manipulação de strings (2024).
+
+## Formação
+
+- Análise e Desenvolvimento de Sistemas (EAD) — UniFECAF
+- Full Stack — Geração Tech (concluído)
+- Residência em TIC / C-Jovem (concluído)
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/dennis-araujo-554791266
