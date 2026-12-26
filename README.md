@@ -36,3 +36,4 @@ Página de currículo construída para praticar componentização e estilizaçã
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/dennis-araujo-554791266
+- E-mail: Dennysedu50@gmail.com
